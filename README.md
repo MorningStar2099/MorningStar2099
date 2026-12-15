@@ -16,7 +16,7 @@
 ## 关注方向
 
 - 本地大模型管理与网关工具
-- AI 助手技能生态与 MCP 工作流
+- AI影视全流程创作工具
 - 轻量、顺手的 Windows 桌面效率软件
 
 ## 交流与反馈
@@ -25,7 +25,7 @@
 
 ---
 
-### About Me (English)
+### About Me
 
 Hi, I'm **MorningStar** — an indie creator and Vibe Coding enthusiast building practical Windows desktop utilities and local AI tools.
 
