@@ -1,4 +1,4 @@
-# 你好，我是晨星 (MorningStar)
+# 你好，我是晨星 MorningStar
 
 独立创作者 / Vibe Coding 爱好者，专注打造实用、清爽的 **Windows 桌面工具** 与 **本地 AI 应用**。
 
